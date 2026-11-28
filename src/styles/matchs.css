@@ -1,0 +1,273 @@
+
+/* Formulaire Ajouter Match uniquement */
+
+.add-match-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+  max-width: 600px;
+  margin: 25px auto;
+}
+
+.add-match-form label {
+  display: block;
+  width: 100%;
+  margin-bottom: -12px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.add-match-form input,
+.add-match-form select {
+  display: block;
+  width: 100%;
+  min-height: 45px;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border-radius: 8px;
+}
+
+.add-match-form button {
+  width: 100%;
+  min-height: 46px;
+}
+
+.add-match-form select:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+@media (max-width: 600px) {
+  .add-match-form {
+    width: 100%;
+  }
+}
+
+/* MATCHES PAGE */
+
+.matches-page {
+  min-height: 100vh;
+  padding: 40px 6%;
+  background: #101c35;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.matches-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.matches-header h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.matches-header p {
+  color: #aab4c8;
+  margin-bottom: 15px;
+}
+
+.matches-header h3 {
+  margin-bottom: 20px;
+}
+
+.match-add-btn {
+  display: inline-block;
+  background: #d6ad55;
+  color: #101c35;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.matches-filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.matches-filters input,
+.matches-filters select {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #d6ad55;
+  background: #0a1426;
+  color: white;
+  min-width: 220px;
+}
+
+.matches-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.match-card {
+  width: 100%;
+  min-height: 180px;
+  box-sizing: border-box;
+  background: #0a1426;
+  border: 1px solid rgba(214, 173, 85, .3);
+  border-radius: 15px;
+  padding: 15px 25px;
+  text-align: center;
+}
+.match-card:hover {
+  transform: translateY(-5px);
+  border-color: #d6ad55;
+}
+
+.match-league {
+  color: #d6ad55;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.match-teams {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 10px;
+}
+
+.match-team {
+  text-align: center;
+  min-width: 0;
+}
+
+.match-team img,
+.match-logo-fallback {
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.match-logo-fallback {
+  border-radius: 50%;
+  background: #182b4b;
+  color: #d6ad55;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.match-team h3 {
+  font-size: 15px;
+  margin: 12px 0 5px;
+  overflow-wrap: anywhere;
+}
+
+.match-team span {
+  color: #aab4c8;
+  font-size: 12px;
+}
+
+.match-result strong {
+  font-size: 22px;
+  color: #d6ad55;
+  white-space: nowrap;
+}
+
+.match-info {
+  margin-top: 25px;
+  text-align: center;
+  color: #c3ccda;
+  font-size: 14px;
+}
+
+.match-status {
+  display: inline-block;
+  padding: 7px 18px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.match-status.upcoming {
+  background: #243d62;
+  color: #d9e9ff;
+}
+
+.match-status.live {
+  background: #6b2929;
+  color: #ffaaaa;
+}
+
+.match-status.finished {
+  background: #204b38;
+  color: #a8edc4;
+}
+
+.match-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.match-actions a,
+.match-actions button {
+  padding: 9px 13px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.match-details-btn {
+  background: #d6ad55;
+  color: #101c35;
+}
+
+.match-edit-btn {
+  border: 1px solid #d6ad55 !important;
+  color: #d6ad55;
+  background: transparent;
+}
+
+.match-delete-btn {
+  background: #8d3030;
+  color: white;
+}
+
+.matches-empty {
+  text-align: center;
+  color: #aab4c8;
+  margin-top: 50px;
+}
+
+@media (max-width: 600px) {
+  .matches-page {
+    padding: 25px 15px;
+  }
+
+  .matches-header h1 {
+    font-size: 26px;
+  }
+
+  .match-team img,
+  .match-logo-fallback {
+    width: 65px;
+    height: 65px;
+  }
+
+  .match-team h3 {
+    font-size: 13px;
+  }
+}

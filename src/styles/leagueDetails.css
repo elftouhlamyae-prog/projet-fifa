@@ -1,0 +1,183 @@
+
+.details-container {
+  background: #101c35;
+  min-height: 100vh;
+  color: white;
+  padding-bottom: 50px;
+}
+
+
+.league-hero {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  padding: 50px 8%;
+  position: relative;
+  overflow: hidden;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(10, 20, 40, 0.85),
+      rgba(10, 20, 40, 0.25)
+    ),
+    url("https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=1800");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero-label {
+  color: #d6ad55;
+  letter-spacing: 4px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin: 18px 0;
+  text-transform: uppercase;
+}
+
+.hero-country {
+  color: #d5dbea;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.back-btn {
+  display: inline-block;
+  background: #d6ad55;
+  color: #101c35;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+.details-content {
+  padding: 35px 8%;
+}
+
+.section-title {
+  font-size: 25px;
+  margin: 35px 0 20px;
+  border-left: 4px solid #d6ad55;
+  padding-left: 13px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: #192945;
+  border: 1px solid #34435f;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.stat-card:hover {
+  border-color: #d6ad55;
+  transform: translateY(-5px);
+}
+
+.stat-card span {
+  font-size: 30px;
+}
+
+.stat-card h2 {
+  color: #d6ad55;
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.stat-card p {
+  color: #cbd2df;
+}
+
+.info-card {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  background: #192945;
+  padding: 28px;
+  border-radius: 15px;
+  border: 1px solid #34435f;
+}
+
+.info-card span {
+  color: #d6ad55;
+  font-size: 14px;
+}
+
+.info-card h3 {
+  margin-top: 8px;
+}
+
+.details-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.list-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: #192945;
+  border: 1px solid #34435f;
+  border-radius: 12px;
+}
+
+.list-card span {
+  font-size: 25px;
+}
+
+.list-card h3 {
+  font-size: 16px;
+}
+
+.empty-message {
+  color: #cbd2df;
+}
+
+@media (max-width: 700px) {
+  .league-hero {
+    min-height: 320px;
+    padding: 35px 6%;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-card {
+    grid-template-columns: 1fr;
+  }
+
+  .details-content {
+    padding: 25px 6%;
+  }
+}

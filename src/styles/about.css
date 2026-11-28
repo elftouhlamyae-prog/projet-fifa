@@ -1,0 +1,325 @@
+
+.about-page {
+  background: #101c35;
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* GENERAL */
+
+.about-tag {
+  color: #8da9d6;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* HERO */
+
+.about-hero {
+  min-height: 520px;
+  background:
+    linear-gradient(90deg, rgba(5, 13, 29, 0.92), rgba(5, 13, 29, 0.15)),
+    url("https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=1600")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 60px 9%;
+}
+
+.about-hero-overlay {
+  max-width: 650px;
+}
+
+.about-hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.1;
+  margin: 22px 0;
+}
+
+.about-hero p {
+  color: #d2dbea;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 520px;
+}
+
+.about-hero-link {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 22px;
+  border: 1px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.about-hero-link:hover {
+  background: #fff;
+  color: #101c35;
+}
+
+/* HISTORY */
+
+.history-section {
+  padding: 85px 9%;
+
+  color: #a7a9ae;
+}
+
+.history-heading {
+  max-width: 750px;
+  margin-bottom: 55px;
+}
+
+.history-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  line-height: 1.3;
+  margin: 15px 0;
+}
+
+.history-heading p {
+  color: #afbcd4;
+  line-height: 1.8;
+}
+
+.history-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.history-item {
+  position: relative;
+  border-top: 2px solid #4e74a9;
+  padding-top: 20px;
+}
+
+.history-year {
+  color: #5274a5;
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.history-line {
+  width: 12px;
+  height: 12px;
+  background: #5274a5;
+  border-radius: 50%;
+  position: absolute;
+  top: -7px;
+  left: 0;
+}
+
+.history-text h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.history-text p {
+  color: #b7c1d4;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* DISCOVER */
+
+.about-discover {
+  padding: 85px 7%;
+}
+
+.discover-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.discover-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.discover-heading p {
+  color: #aab4c8;
+}
+
+.discover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.discover-card {
+  height: 310px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  background: #0a1426;
+}
+
+.discover-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s;
+}
+
+.discover-card:hover img {
+  transform: scale(1.08);
+}
+
+.discover-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: linear-gradient(
+    transparent 5%,
+    rgba(5, 13, 29, 0.45) 40%,
+    rgba(5, 13, 29, 0.96) 100%
+  );
+}
+
+.discover-overlay span {
+  color: #b7c9e5;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.discover-overlay h3 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  margin: 10px 0 5px;
+}
+
+.discover-overlay p {
+  color: #d0d9e7;
+  font-size: 14px;
+  margin: 5px 0 15px;
+}
+
+.discover-overlay b {
+  color: #a9c1e5;
+  font-size: 14px;
+}
+
+/* PROJECT */
+
+.about-project {
+  margin: 20px 7% 85px;
+  background: #0a1426;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.project-image {
+  min-height: 390px;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.project-content {
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.project-content h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  margin: 15px 0;
+}
+
+.project-content p {
+  color: #b9c4d7;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.project-button {
+  align-self: flex-start;
+  margin-top: 15px;
+  padding: 13px 20px;
+  background: #fff;
+  color: #101c35;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.project-button:hover {
+  background: #aabbd8;
+  transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .history-timeline {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 35px;
+  }
+
+  .about-project {
+    grid-template-columns: 1fr;
+  }
+
+  .project-image {
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-hero {
+    min-height: 430px;
+    padding: 40px 7%;
+  }
+
+  .history-section,
+  .about-discover {
+    padding: 60px 6%;
+  }
+
+  .history-heading h2,
+  .discover-heading h2 {
+    font-size: 28px;
+  }
+
+  .history-timeline {
+    grid-template-columns: 1fr;
+  }
+
+  .discover-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .discover-card {
+    height: 270px;
+  }
+
+  .project-content {
+    padding: 28px;
+  }
+
+  .project-content h2 {
+    font-size: 28px;
+  }
+}
