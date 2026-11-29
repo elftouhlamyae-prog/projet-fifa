@@ -5,7 +5,7 @@ import { login } from "../redux/actions/authActions";
 import { FaFutbol } from "react-icons/fa";
 import "../styles/auth.css";
 
-function Login() {
+function Login( ) {
   const dispatch = useDispatch();
 
   const isAuthenticated = useSelector((state) => state.auth.isAuthenticated);

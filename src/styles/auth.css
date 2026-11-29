@@ -1,64 +1,66 @@
-/* ===== Page de connexion / inscription ===== */
+
 .auth-page {
   min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 20px;
-  background: linear-gradient(135deg, var(--bleu) 0%, var(--bleu-clair) 100%);
+  background: #0a1426;
 }
 
-/* ===== La boîte du formulaire ===== */
+/* La boîte du formulaire */
 .auth-box {
   width: 100%;
   max-width: 420px;
-  background-color: var(--bleu-clair);
+  background-color: #101c35;
   border: 1px solid #2a3c66;
   border-radius: 16px;
   padding: 30px;
+  box-sizing: border-box;
 }
 
-/* ===== Logo FIFA ===== */
+/* Logo FIFA */
 .auth-logo {
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 10px;
   font-size: 32px;
-  color: var(--blanc);
+  color: #ffffff;
   margin-bottom: 10px;
 }
 
 .auth-box h2 {
   text-align: center;
-  color: var(--or);
+  color: #ffffff;
   margin-bottom: 15px;
 }
 
-/* ===== Champs ===== */
+/* Champs */
 .auth-box label {
   display: block;
   margin: 12px 0 5px;
-  color: var(--or);
+  color: #ffffff;
 }
 
 .auth-box input {
   width: 100%;
+  box-sizing: border-box;
   padding: 10px;
   border-radius: 8px;
-  border: 1px solid #2a3c66;
-  background-color: var(--bleu);
-  color: var(--blanc);
+  border: 1px solid #405477;
+  background-color: #0a1426;
+  color: #ffffff;
 }
 
-/* ===== Bouton ===== */
+/* Bouton */
 .auth-box .btn {
   width: 100%;
   margin-top: 20px;
   padding: 12px;
 }
 
-/* ===== Lien en bas ===== */
+/* Lien en bas */
 .auth-link {
   text-align: center;
   margin-top: 15px;
@@ -66,9 +68,16 @@
 }
 
 .auth-link a {
-  color: var(--or);
+  color: #ffffff;
 }
 
 .auth-link a:hover {
   text-decoration: underline;
+}
+
+/* Message d'erreur */
+.auth-box .error {
+  color: #ff7777;
+  text-align: center;
+  margin-top: 10px;
 }
