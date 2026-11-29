@@ -6,7 +6,6 @@ import {
   LOGOUT
 } from "../actions/types";
 
-// Récupérer les données sauvegardées
 const getSavedAuth = () => {
   try {
     const savedAuth = localStorage.getItem("authData");

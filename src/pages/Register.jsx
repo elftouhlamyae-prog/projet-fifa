@@ -23,7 +23,7 @@ function Register() {
   const [done, setDone] = useState(false);
 
   if (done) {
-    return <Navigate to="/login" />;
+    return <Navigate to="/login" replace />;
   }
 
   const handleChange = (e) => {

@@ -8,14 +8,12 @@ import {
 } from "../../redux/actions/playerActions";
 import "../../styles/players.css";
 
-// Récupérer le pays
 const getCountry = (player) =>
   player.country ||
   player.citizenship ||
   player.nationality ||
   "";
 
-// Récupérer la position
 const getPosition = (player) => {
   const position = player.position;
 
@@ -41,7 +39,6 @@ function Players() {
   const [loading, setLoading] = useState(false);
   const [visibleCount, setVisibleCount] = useState(50);
 
-  // Charger les joueurs
   useEffect(() => {
     if (clubs.length === 0 || players.length > 0) return;
 
@@ -60,14 +57,12 @@ function Players() {
     loadPlayers();
   }, [dispatch, clubs.length, players.length]);
 
-  // Récupérer le club
   const getClub = (clubId) => {
     return clubs.find(
       (club) => String(club.id) === String(clubId)
     );
   };
 
-  // Afficher 50 joueurs
   const visiblePlayers = players.slice(0, visibleCount);
 
   return (

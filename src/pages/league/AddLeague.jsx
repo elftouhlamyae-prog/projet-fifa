@@ -6,7 +6,6 @@ import { addLeague } from "../../redux/actions/leagueActions";
 function AddLeague() {
   const dispatch = useDispatch();
 
-  // Les champs du formulaire (un seul objet)
   const [form, setForm] = useState({
     name: "",
     country: "",
@@ -15,24 +14,21 @@ function AddLeague() {
     status: "active",
   });
 
-  // Quand l'ajout est fait, on retourne à la liste
   const [done, setDone] = useState(false);
 
   if (done) {
     return <Navigate to="/leagues" />;
   }
 
-  // Met à jour le champ qui change
   const handleChange = (e) => {
     setForm({ ...form, [e.target.name]: e.target.value });
   };
 
-  // Quand on clique sur "Ajouter"
   const handleSubmit = (e) => {
     e.preventDefault();
 
     const newLeague = {
-      id: Date.now(), // un id unique
+      id: Date.now(), 
       name: form.name,
       country: form.country,
       season: form.season,

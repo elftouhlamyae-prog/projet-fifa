@@ -93,7 +93,6 @@ function App() {
         <Route path="/register" element={<Register />} />
         <Route path="/logout" element={<Logout />} />
 
-        {/* Championnats */}
         <Route path="/leagues" element={<Leagues />} />
         <Route path="/leagues/:id" element={<LeagueDetails />} />
 
@@ -107,7 +106,6 @@ function App() {
           element={Protected(EditLeague)}
         />
 
-        {/* Clubs */}
         <Route path="/clubs" element={<Clubs />} />
         <Route path="/clubs/:id" element={<ClubDetails />} />
 
@@ -121,7 +119,6 @@ function App() {
           element={Protected(EditClub)}
         />
 
-        {/* Joueurs */}
         <Route path="/players" element={<Players />} />
         <Route path="/players/:id" element={<PlayerDetails />} />
 
@@ -135,7 +132,6 @@ function App() {
           element={Protected(EditPlayer)}
         />
 
-        {/* Matchs */}
         <Route path="/matchs" element={<Matchs />} />
         <Route path="/matchs/:id" element={<MatchDetails />} />
 
